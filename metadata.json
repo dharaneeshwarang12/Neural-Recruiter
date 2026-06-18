@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Candidate Discovery",
+  "description": "An AI recruiter application that interprets complex job descriptions, weighs candidate behavioral signals, and semantic-ranks fitting candidates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
